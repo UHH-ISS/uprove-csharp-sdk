@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>UProveBench</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../UProveCrypto/UProveCrypto.csproj" />
+    <ProjectReference Include="../UProveSample/UProveSample.csproj" />
+  </ItemGroup>
+</Project>
